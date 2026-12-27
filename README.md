@@ -22,7 +22,7 @@
 - [Nevzat Eren Tuğ • Ağaç önemi ve seçim kararlılığı](notebooks/NevzatErenTug_23040101022_BeyRenGarage_FET445_2.ipynb)
 - [Bulgular ve sınırlar](docs/rapor-notlari.md) · [Şekil 7 için altı fiyat grubu](docs/cart-artik.json)
 - [Kaynak ve akademik kullanım](docs/kaynak.md) · [66 alanın sözlüğü](docs/degiskenler-66.md) · [Ortak ayrım](docs/bolme.json)
-- [Defter kılavuzu](notebooks/KILAVUZ.md) · [Doğrulama kapsamı](docs/dogrulama-v2.md) · [Teslim listesi](docs/teslim-kontrolu.md)
+- [Defter kılavuzu](notebooks/KILAVUZ.md) · [Doğrulama kapsamı](docs/dogrulama-v2.md)
 
 ## Defterleri nasıl çalıştırırım?
 
@@ -80,7 +80,7 @@ Aşağıdaki komutlar yalnız eğitim dosyaları hazır olan ayrı bir araştır
 
 Takip deneyini eski puanlara başvurmadan tekrarlamak için son komutun yerine `.\.venv-beyren\Scripts\python.exe egitimi_yinele.py --egit --bagimsiz` kullanabilirsiniz. Bu seçenek `data/ortak` içindeki iki eğitim dosyasını kullanır. Eğitim dosyasının ve katların imzalarını `docs/train_schema.json` ve `docs/bolme.json` ile denetler. Sonuçları `data/gelistirme_v2` altına yazar. İki seçenek de aynı çıktı klasörünü kullandığı için bir kopyada yalnız birini çalıştırın. Defterler, raporla karşılaştırma yapabilmek için kayıtlı puanlara ihtiyaç duyar.
 
-- [modelleme.py](modelleme.py), [run_member.py](run_member.py) ve [cv_results.py](cv_results.py) ilk deneydeki katları, Ridge aramasını ve A1 ormanlarını içerir. [ilk_egitim_plani.py](ilk_egitim_plani.py) eğitim kararını `data/ilk_plan_provasi` altında tutar.
+- [modelleme.py](modelleme.py), [run_member.py](run_member.py) ve [cv_results.py](cv_results.py) ilk deneydeki çapraz doğrulama katlarını, Ridge için parametre aramasını ve Random Forest ile Extra Trees modellerinin ayarlarını içerir. [ilk_egitim_plani.py](ilk_egitim_plani.py) eğitim kararını `data/ilk_plan_provasi` altında tutar.
 - [gelistirme.py](gelistirme.py) takip deneyini yürütür. [egitimi_yinele.py](egitimi_yinele.py) sonuçları `data/gelistirme_v2` altında tutar ve dış puanları arşivle karşılaştırır. Aynı dizin varsa işlemi başlatmaz.
 - [experiment.py](experiment.py) ve [audit.py](audit.py) eski pilot çalışmaya aittir. Alan tanımlarını, dönüşümleri ve ölçü hesaplarını bu dosyalardan alıyoruz. Kendi komut satırı girişleri farklı bir veri ayrımına ve test işlemlerine aittir. Bu iki dosyayı doğrudan çalıştırmayın.
 - [ortak_ayrim.py](ortak_ayrim.py) ilk ayrımı yapan özgün koddur. Yeni kopyada yalnız eğitim dosyalarını hazırlamak için 2. bölümdeki komutu kullanın.
