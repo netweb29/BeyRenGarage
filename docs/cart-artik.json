@@ -1,0 +1,56 @@
+[
+  {
+    "alt_usd": 0,
+    "ust_usd": 10000,
+    "adet": 16965,
+    "q1_usd": -869.0029,
+    "medyan_usd": 156.9064,
+    "q3_usd": 1250.553,
+    "tahmin_yuksek": 7748
+  },
+  {
+    "alt_usd": 10000,
+    "ust_usd": 20000,
+    "adet": 46081,
+    "q1_usd": -1180.2728,
+    "medyan_usd": 39.839,
+    "q3_usd": 1319.3623,
+    "tahmin_yuksek": 22662
+  },
+  {
+    "alt_usd": 20000,
+    "ust_usd": 30000,
+    "adet": 30240,
+    "q1_usd": -1660.1337,
+    "medyan_usd": -67.2586,
+    "q3_usd": 1610.279,
+    "tahmin_yuksek": 15512
+  },
+  {
+    "alt_usd": 30000,
+    "ust_usd": 40000,
+    "adet": 16559,
+    "q1_usd": -2332.9619,
+    "medyan_usd": -134.7221,
+    "q3_usd": 2109.8006,
+    "tahmin_yuksek": 8579
+  },
+  {
+    "alt_usd": 40000,
+    "ust_usd": 50000,
+    "adet": 6321,
+    "q1_usd": -3052.007,
+    "medyan_usd": -340.8372,
+    "q3_usd": 2487.3885,
+    "tahmin_yuksek": 3363
+  },
+  {
+    "alt_usd": 50000,
+    "ust_usd": null,
+    "adet": 3834,
+    "q1_usd": -6313.9946,
+    "medyan_usd": -978.9981,
+    "q3_usd": 4275.1398,
+    "tahmin_yuksek": 2127
+  }
+]

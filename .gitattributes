@@ -1,0 +1,8 @@
+# İlk sürümün kimlik kontrolleri dosyaların özgün baytlarını kullanır.
+*.py -text whitespace=trailing-space,space-before-tab,cr-at-eol
+docs/*.json -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.ipynb -text whitespace=trailing-space,space-before-tab,cr-at-eol
+*.png binary
+*.pdf binary
+*.md text eol=lf
+*.txt text eol=lf

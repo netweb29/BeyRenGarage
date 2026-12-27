@@ -1,0 +1,41 @@
+{
+  "raw_rows": 3000040,
+  "used_rows": 1529003,
+  "duplicate_listing_rows_removed": 24,
+  "excluded_legacy": 180000,
+  "fresh_pool": 1348979,
+  "sample_seed": 445,
+  "seed": 42,
+  "train_rows": 120000,
+  "reserved_rows": 30000,
+  "stratify": "body_type",
+  "sample_quotas": {
+    "Bilinmiyor": 170,
+    "Convertible": 2021,
+    "Coupe": 4762,
+    "Hatchback": 5177,
+    "Minivan": 4789,
+    "Pickup Truck": 19696,
+    "SUV / Crossover": 63859,
+    "Sedan": 44410,
+    "Van": 1886,
+    "Wagon": 3230
+  },
+  "train_quotas": {
+    "Bilinmiyor": 136,
+    "Convertible": 1617,
+    "Coupe": 3809,
+    "Hatchback": 4142,
+    "Minivan": 3831,
+    "Pickup Truck": 15757,
+    "SUV / Crossover": 51087,
+    "Sedan": 35528,
+    "Van": 1509,
+    "Wagon": 2584
+  },
+  "train_index_sha256": "7092671f148de1599c8600fed91e74800f622971347ea7023f5685a85510ba89",
+  "reserved_index_sha256": "95c238ce0a0919c0b6d02054768fad41d7befb28038995853d1142cea687022e",
+  "vin_overlap": 0,
+  "listing_id_overlap": 0,
+  "fold_sha256": "9fcc80df3f7625a73302514f4e43bd01d8375f8ccc04c04c19dca3faa7f71af6"
+}

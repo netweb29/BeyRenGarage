@@ -1,0 +1,52 @@
+{
+  "source": "Önceki eğitim denetimi • 5 dış eğitim parçası, her biri 96.000 ilan",
+  "fields": [
+    [
+      "bed",
+      98.83021,
+      98.85312
+    ],
+    [
+      "bed_height",
+      100.0,
+      100.0
+    ],
+    [
+      "bed_length",
+      88.15417,
+      88.17812
+    ],
+    [
+      "cabin",
+      97.45,
+      97.49792
+    ],
+    [
+      "combine_fuel_economy",
+      100.0,
+      100.0
+    ],
+    [
+      "is_certified",
+      100.0,
+      100.0
+    ],
+    [
+      "vehicle_damage_category",
+      100.0,
+      100.0
+    ],
+    [
+      "is_cpo",
+      88.05,
+      88.1375
+    ],
+    [
+      "is_oemcpo",
+      91.09687,
+      91.25312
+    ]
+  ],
+  "seller_known": 119993,
+  "seller_seen": 113501
+}
