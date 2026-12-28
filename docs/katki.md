@@ -13,7 +13,9 @@ Beytullah Daldaban veri hazırlığı, Pearson filtresi ve doğrusal modellerden
 
 ## Ortak çalışma ve araç desteği
 
-Ortak veri işleme ve deney kodu iki defterde de kullanılır. Kod düzenleme, hata denetimi, görselleştirme ve rapor ve sunum hazırlığı için Codex desteği alınmıştır. Defterdeki üye adı, ortak kodun tamamının tek kişi tarafından yazıldığını göstermez.
+Ortak veri işleme ve deney kodu iki defterde de kullanılır. Defterdeki üye adı, ortak kodun tamamının tek kişi tarafından yazıldığını göstermez.
+
+Final dosyaları 27 Aralık 2026’da Beytullah’ın GitHub hesabından toplu yüklendi. Commit sayısı iş bölümünü göstermez.
 
 ## Defterlerdeki bireysel incelemeler
 

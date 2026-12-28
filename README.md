@@ -1,6 +1,6 @@
 # BeyRenGarage • FET445
 
-**Araç ve ilan özelliklerinden ikinci el bir aracın ilan fiyatını ne kadar doğru tahmin edebiliriz?** Eylül 2020 ABD CarGurus envanterindeki fiyatlar USD cinsinden ilan fiyatlarıdır. Birincil ölçüt MAE. Başarı hedefi eğitim verisindeki ortalama fiyatı kullanan referans modele göre en az %20 daha düşük MAE.
+**Araç ve ilan özelliklerinden ikinci el bir aracın ilan fiyatını ne kadar doğru tahmin edebiliriz?** Eylül 2020 ABD CarGurus envanterindeki fiyatlar USD cinsinden ilan fiyatlarıdır. Birincil ölçüt MAE. Başarı hedefi, eğitim verisindeki ortalama fiyatı kullanan referans modele göre en az %20 daha düşük MAE.
 
 | Deney | Seçilen yöntem | Beş kat MAE ± ss | İlk test MAE |
 |---|---|---:|---:|
@@ -12,7 +12,7 @@
 
 ## Rapor ve sunum
 
-[Proje raporu, PDF](docs/BeytullahDaldaban_23040101030_BeyRenGarage_FET445_ProjectReport.pdf) · [Sunum videosu, MP4](BeytullahDaldaban_23040101030_BeyRenGarage_FET445_Presentation.mp4) · [Deney tablosu](docs/ekip-v2.md) · [İki üyenin sorumlulukları](docs/katki.md)
+[Proje raporu, PDF](docs/BeytullahDaldaban_23040101030_BeyRenGarage_FET445_ProjectReport.pdf) · [Proje önerisi, PDF](docs/BeytullahDaldaban_23040101030_BeyRenGarage_FET445_ProjectOutline.pdf) · [Sunum videosu, MP4](BeytullahDaldaban_23040101030_BeyRenGarage_FET445_Presentation.mp4) · [Deney tablosu](docs/ekip-v2.md) · [İki üyenin sorumlulukları](docs/katki.md)
 
 İlk Ridge için α seçimi ve hata hesabında aynı beş kat kullanıldı. Bu durum doğrulama hatasında iyimserliğe yol açabilir. Aday havuzu ilk profilden etkilendi. Kat içindeki yüzde 50 eksiklik denetimi kalan 35 aday için geçerlidir. İlk test sonrasındaki keşifsel analizi raporun 9.1.2 bölümünde ayrı değerlendirdik.
 

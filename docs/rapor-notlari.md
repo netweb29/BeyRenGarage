@@ -63,6 +63,8 @@ Kimlikler, fiyat avantajı, açıklama ve ilanda kalma süresi girdi yapılmadı
 
 Öneride CART derinliğini doğrulamada seçmeyi planlamıştık. Ortak deneyde en çok 24 düzey ve yaprakta en az 10 örnek kullandık. Bu sınırların en iyi değerler olduğunu gösteren bir arama yapmadık.
 
+Referans model dışındaki modelleri log(1 + fiyat) ile eğittik ve tahminleri düzeltme yapmadan dolara çevirdik. Bu tahminler ortalamadan çok medyana yakın olabilir. Ortalama fiyatı düşük tahmin etme riski RMSE ve R² değerlerini etkileyebilir.
+
 İlk Ridge’de α seçimi ve seçilen ayarı değerlendirme aynı katlarda yapıldı. Bu durum doğrulama hatasını iyimser gösterebilir. 30 ve 31 kaynak alan, en az 30 aday hedefiyle uyumlu tasarım tercihleridir. Alt küme boyutunu optimize etmedik. Ağaç önemine göre seçimde derinlik 14, yaprak alt sınırı 12, sütun oranı 0,035, ağaç sayısı 16 ve tohum 42 idi. Bu seçici, fiyat tahmini için ayarlanan ET’den ayrıdır.
 
 Beytullah’ın tam eğitimdeki son RF aramasında A6 ve A8’in iç MAE değerleri 2.484,1521 ve 2.484,1581 USD oldu. Bir sentten küçük fark tek bölmede güçlü bir üstünlük göstermez. Eren’in defterinde [CART grupları](cart-artik.json) kullanılarak fiyat yükseldikçe orta %50’nin genişlediği gösterildi.
